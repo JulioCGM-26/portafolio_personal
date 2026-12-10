@@ -44,6 +44,8 @@ main {
   display: flex;
   flex-direction: row;
   justify-content: space-around;
+  align-items: center;
+  gap: 40px;
   background-color: transparent;
 }
 
@@ -74,7 +76,8 @@ main {
 }
 
 .mifoto {
-  width: 90%;
+  width: 100%;
+  max-width: 350px;
   height: auto;
   border-radius: 20px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
