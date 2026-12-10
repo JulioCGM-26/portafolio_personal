@@ -9,25 +9,36 @@
   </head>
   <body>
     <header class="nav">
-      <i class="fa-solid fa-briefcase"></i>
-      <nav class="pestañas">
+      <span>JG</span>
+      <nav class="pestañas" onclick="">
         <a href="../index.html">Inicio</a>
         <a href="/pantallas/habilidades.html">Habilidades</a>
         <a href="/pantallas/proyectos.html">Proyectos</a>
         <a href="/pantallas/contacto.html">Contacto</a>
       </nav>
-      <i class="fa-solid fa-sun" style="color: rgb(255, 160, 59)"></i>
+      <div class="dia">
+        <i
+          class="fa-regular fa-sun fa-float"
+          style="color: rgb(231, 181, 0)"
+        ></i>
+      </div>
+
+      <div class="noche">
+        <i class="fa-regular fa-moon fa-float"></i>
+      </div>
     </header>
 
     <main>
       <h1 class="titulo">PROYECTOS</h1>
-
-      <h3>He liderado varios proyectos junto a mi equipo de trabajo:</h3>
-
       <section class="proyectos">
-        <section class="tp">
+        <section class="tp" id="tperp">
           <img src="/imgs/soportec.png" alt="SoporTec" />
           <h2>SoporTec</h2>
+          <div class="etiquetas">
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>HTML / CSS</span>
+          </div>
           <h3>Acerca de este proyecto:</h3>
           <p>
             SoporTec es una aplicación web desarrollada en PHP con base de datos
@@ -38,26 +49,43 @@
             por un administrador.
           </p>
 
+          <p>El sistema opera bajo tres roles diferenciados:</p>
+          <ul>
+            <li>
+              Solicitante: Usuario que registra solicitudes de soporte técnico.
+            </li>
+            <li>
+              Trabajador: Técnico que acepta, atiende y genera reportes de
+              solución.
+            </li>
+            <li>
+              Administrador: Supervisor que monitorea todas las solicitudes y
+              genera reportes de período.
+            </li>
+          </ul>
           <p>
-            El sistema opera bajo tres roles diferenciados: • Solicitante (rol
-            1): Usuario que registra solicitudes de soporte técnico. •
-            Trabajador (rol 2): Técnico que acepta, atiende y genera reportes de
-            solución. • Administrador (rol 3): Supervisor que monitorea todas
-            las solicitudes y genera reportes de período. El ciclo de vida de
-            una solicitud atraviesa los siguientes estados: Pendiente → En
-            Proceso → En Revisión → Finalizada (o Reporte Rechazado si el
-            solicitante rechaza el reporte del técnico).
+            El ciclo de vida de una solicitud atraviesa los siguientes estados:
+            Pendiente → En Proceso → En Revisión → Finalizada (o Reporte
+            Rechazado si el solicitante rechaza el reporte del técnico).
           </p>
-
-          <p>
-            Echa un pequeño vistazo a la documentacioóndel proyecto:
-            https://drive.google.com/file/d/1wtEU1tQu87LviVXaO-gb3wkq9XPBl5J4/view?usp=sharing
-          </p>
+          <br />
+          <a
+            href="https://drive.google.com/file/d/1wtEU1tQu87LviVXaO-gb3wkq9XPBl5J4/view?usp=sharing"
+            target="_blank"
+            class="btn_doc"
+          >
+            Ver documentación
+          </a>
         </section>
 
-        <section class="tp">
+        <section class="tp" id="tpherdez">
           <img src="/imgs/grupo-herdez.png" alt="HerdezERP" />
           <h2 id="erp">Herdez ERP</h2>
+          <div class="etiquetas">
+            <span>Angular</span>
+            <span>MySQL</span>
+            <span>Flask</span>
+          </div>
           <h3>Acerca de este proyecto:</h3>
           <p>
             Se trata de una propuesta hacia Grupo Herdez, como el sistema
@@ -75,12 +103,13 @@
             características de Grupo Herdez tenga un mejor control de sus
             operaciones.
           </p>
-
-          <p>
-            Si estas interesado en saber más acerca del proyecto, aquí esta la
-            documentacioón:
-            https://drive.google.com/file/d/1kocfJgE86ug_9pA4ep8gar5ZsOGVuocX/view?usp=sharing
-          </p>
+          <br />
+          <a
+            href="https://drive.google.com/file/d/1kocfJgE86ug_9pA4ep8gar5ZsOGVuocX/view?usp=sharing"
+            class="btn_doc"
+          >
+            Ver documentación
+          </a>
         </section>
       </section>
     </main>
@@ -89,4 +118,5 @@
       <i class="fa-regular fa-envelope"></i>
     </div>
   </body>
+  <script src="../script.js"></script>
 </html>

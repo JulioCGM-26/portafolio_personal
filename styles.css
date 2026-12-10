@@ -13,7 +13,7 @@ body * {
   align-items: center;
   justify-content: space-between;
   padding: 15px;
-  color: rgb(0, 0, 175);
+  color: blue;
   border-radius: 15px;
   position: sticky;
   top: 12px;
@@ -43,57 +43,98 @@ main {
   padding: 40px;
   display: flex;
   flex-direction: row;
+  justify-content: space-around;
   background-color: transparent;
 }
 
 .nombre {
   display: flex;
   flex-direction: column;
-  color: blue;
-  background-color: white;
+  color: white;
   border-radius: 10px;
-  justify-content: center;
-  text-align: center;
+  justify-content: end;
+  text-align: left;
   padding: 20px;
-  font-size: 15px;
+  font-size: 35px;
+  line-height: 0.5px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.nombre h1 {
+  font-size: 25px;
+}
+
+.nombre h2 {
+  font-size: 30px;
 }
 
 .foto {
   display: grid;
-  place-items: center;
-  margin: auto;
+  place-items: end;
 }
 
 .mifoto {
-  height: 600px;
+  width: 90%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
 .s2 {
-  display: flex;
-  flex-direction: row;
-  background-color: green;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin: 50px auto;
+  padding: 20px;
 }
 
-.sobremi {
-  display: flex;
-  flex-direction: column;
-  color: blue;
-  background-color: aqua;
-  justify-content: center;
-  text-align: center;
-  padding: 20px;
-  font-size: 26px;
+.sobremi,
+.hobbies {
+  color: white;
+  border-left: 4px solid white;
+  padding-left: 20px;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.7;
 }
 
-.experiencia {
-  display: flex;
-  flex-direction: column;
-  color: blue;
-  background-color: aqua;
-  justify-content: center;
+.sobremi h3,
+.hobbies h3 {
+  color: rgb(255, 191, 73);
+  font-size: 25px;
+}
+
+model-viewer {
+  width: 100%;
+  height: 450px;
+}
+
+.galeria div {
+  border-radius: 15px;
+  padding: 25px;
   text-align: center;
-  padding: 20px;
-  font-size: 26px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+#gal {
+  font-size: 30px;
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.galeria img {
+  width: 100%;
+  height: 300px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.galeria img:hover {
+  transform: scale(1.03);
 }
 
 .habilidades {
@@ -133,7 +174,7 @@ main {
   font-size: 45px;
   text-align: center;
   color: white;
-  letter-spacing: 3px;
+
   text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
   margin: 30px;
 }
@@ -251,6 +292,7 @@ footer {
   display: flex;
   flex-direction: column;
   gap: 40px;
+  margin: 0px 50px;
 }
 
 .tp {
@@ -260,13 +302,25 @@ footer {
   padding: 25px;
   box-shadow: 0 6px 7px rgba(0, 0, 0, 0.17);
   text-align: center;
+  transition: transform 0.3s;
+}
+
+#tperp {
+  border-top: 5px solid green;
+}
+
+#tpherdez {
+  border-top: 5px solid red;
+}
+
+.tp:hover {
+  transform: translateY(-5px);
 }
 
 .tp img {
   max-width: 100%;
   height: auto;
   margin-bottom: 17px;
-  transition: transform 0.67s;
 }
 
 .tp h2 {
@@ -285,4 +339,164 @@ footer {
 .tp p {
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   line-height: 1.67;
+  text-align: center;
+  border-top: 2px solid royalblue;
+  padding-top: 15px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.etiquetas {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin-bottom: 17px;
+}
+
+.etiquetas span {
+  background-color: rgb(225, 235, 255);
+  color: royalblue;
+  border-radius: 20px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.tp ul {
+  text-align: center;
+  line-height: 1.67;
+}
+
+.btn_doc {
+  margin-top: 17px;
+  padding: 10px 20px;
+  background-color: royalblue;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.dia {
+  display: none;
+}
+
+body.modo-nocturno {
+  background-color: rgb(34, 34, 34);
+  color: white;
+}
+
+body.modo-nocturno .dia {
+  display: inline-block;
+}
+
+body.modo-nocturno .noche {
+  display: none;
+}
+
+body.modo-nocturno .nav,
+body.modo-nocturno footer,
+body.modo-nocturno .contacto {
+  color: blue;
+}
+
+body.modo-nocturno .pestañas a {
+  color: blue;
+}
+
+body.modo-nocturno .th,
+body.modo-nocturno .thb,
+body.modo-nocturno .redes div,
+body.modo-nocturno .tp {
+  background-color: rgb(67, 67, 67);
+  color: white;
+}
+
+body.modo-nocturno .nombre,
+body.modo-nocturno .redes div,
+body.modo-nocturno .tp h2,
+body.modo-nocturno .tp h3 {
+  color: lightgray;
+}
+
+.cargando {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 6767;
+}
+
+.cargando i {
+  font-size: 67px;
+  color: white;
+}
+
+@media (max-width: 1000px) {
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .pestañas {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .s1 {
+    flex-direction: column;
+    margin: 15px;
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .nombre {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .mifoto {
+    height: auto;
+    max-width: 100%;
+  }
+
+  .s2,
+  .habilidades,
+  .hblandas,
+  .galeria div {
+    grid-template-columns: 1fr;
+  }
+
+  .redes {
+    width: 100%;
+  }
+
+  .redes div {
+    grid-template-columns: 50px 1fr;
+    padding: 12px 15px;
+    word-break: break-word;
+  }
+
+  .redes div i {
+    font-size: 30px;
+  }
+
+  .contacto {
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .linea {
+    width: 100%;
+  }
+
+  .titulo {
+    font-size: 32px;
+  }
 }

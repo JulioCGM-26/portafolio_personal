@@ -11,34 +11,71 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
 </head>
 <body>
+    <div id="cargando" class="cargando">
+        <i class="fa-solid fa-spinner fa-spin-pulse"></i>
+    </div>
+
     <header class="nav">
-        <i class="fa-solid fa-briefcase"></i>
-        <nav class="pestañas">
+        <span>JG</span>
+        <nav class="pestañas" onclick="">
             <a href="index.html">Inicio</a>
             <a href="/pantallas/habilidades.html">Habilidades</a>
             <a href="/pantallas/proyectos.html">Proyectos</a>
             <a href="/pantallas/contacto.html">Contacto</a>
         </nav>
-        <i class="fa-solid fa-sun" style="color: rgb(255, 160, 59);"></i>
+        <div class="dia">
+            <i class="fa-regular fa-sun fa-float" style="color: rgb(231, 181, 0);"></i>
+        </div>
+
+        <div class="noche">
+            <i class="fa-regular fa-moon fa-float"></i>
+        </div>
     </header>
 
     <main>
         <section class="s1">
             <section class="nombre">
-                <h1>Julio Gutiérrez</h1>
-                <h2>Programador y diseñador web</h2>
+                <h1>Hola! Soy Julio</h1>
+                <h2>Ing. Informático</h2>
             </section>
             
             <section class="foto">
-                <img class="mifoto" src="/imgs/uma-musume-mambo.gif"></img>
+                <img class="mifoto" src="/imgs/mifoto.png"></img>
             </section>
         </section>
 
         <section class="s2">
             <section class="sobremi">
                 <h3>Sobre mí</h3>
-                <p>Soy un joven programador, estudiante del Instituto Tecnologico Superior de Rioverde (ITSRV) con una ingenieria en informatica. Me apasiona aprender y entrenar nuevas habilidades, siempre acompañado de un equipo.</p>
+                <p>
+                    Soy estudiante de Ingeniería en Informática en el Instituto Tecnológico Superior de Rioverde (ITSRV). Desde niño me ha llamado la atención cómo funciona la tecnología, y esa misma curiosidad es la que hoy me impulsa a seguir aprendiendo, programando y mejorando mis habilidades cada día.
+                </p>
             </section>
+
+            <section class="hobbies">
+                <h3>Pasatiempos</h3>
+                <p>
+                    En mi tiempo libre disfruto jugar videojuegos y juegos de cartas, dibujar, leer un buen libro y salir de viaje para pasar buenos momentos con mi familia y amigos.
+                </p>
+            </section>
+        </section>
+
+        <model-viewer
+            src="pc-9801ux.glb"
+            alt="Modelo3D"
+            camera-controls
+            auto-rotate
+            >
+        </model-viewer>
+
+        <section class="galeria">
+            <h2 id="gal">Galeria</h2>
+            <div>
+                <img src="imgs/img1.jpeg">
+                <img src="imgs/img2.jpeg">
+                <img src="imgs/img3.jpeg">
+                <img src="imgs/img4.jpeg">
+            </div>
         </section>
     </main>
 
@@ -52,5 +89,6 @@
     </footer>
     
 </body>
-<script></script>
+<script src="script.js"></script>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 </html>
