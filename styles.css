@@ -1,169 +1,171 @@
 body {
-    background-color: rgb(44, 118, 255);
-    margin: 20px 100px;
+  background-color: rgb(44, 118, 255);
+  margin: 20px 100px;
 }
 
 body * {
-    font-family: "JetBrains Mono", monospace;
+  font-family: "JetBrains Mono", monospace;
 }
 
 .nav {
-    background-color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 15px;
-    color: rgb(0, 0, 175);
-    border-radius: 15px; 
-    position: sticky;
-    top: 12px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  color: rgb(0, 0, 175);
+  border-radius: 15px;
+  position: sticky;
+  top: 12px;
 }
 
 .pestañas {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
 }
 
 .pestañas * {
-    text-decoration: none;
+  text-decoration: none;
 }
 
 header i {
-    font-size: 25px;
+  font-size: 25px;
 }
 
 main {
-    background-color: transparent;
+  background-color: transparent;
 }
 
 .s1 {
-    margin: 40px;
-    padding: 40px;
-    display: flex;
-    flex-direction: row;
-    background-color: transparent;
+  margin: 40px;
+  padding: 40px;
+  display: flex;
+  flex-direction: row;
+  background-color: transparent;
 }
 
 .nombre {
-    display: flex;
-    flex-direction: column;
-    color: blue;
-    background-color: white;
-    border-radius: 10px;
-    justify-content: center;
-    text-align: center;
-    padding: 20px;
-    font-size: 15px;
+  display: flex;
+  flex-direction: column;
+  color: blue;
+  background-color: white;
+  border-radius: 10px;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  font-size: 15px;
 }
 
 .foto {
-    display: grid;
-    place-items: center;
-    margin: auto;
+  display: grid;
+  place-items: center;
+  margin: auto;
 }
 
 .mifoto {
-    height: 600px;
+  height: 600px;
 }
 
 .s2 {
-    display: flex;
-    flex-direction: row;
-    background-color: green;
+  display: flex;
+  flex-direction: row;
+  background-color: green;
 }
 
 .sobremi {
-    display: flex;
-    flex-direction: column;
-    color: blue;
-    background-color: aqua;
-    justify-content: center;
-    text-align: center;
-    padding: 20px;
-    font-size: 26px;
+  display: flex;
+  flex-direction: column;
+  color: blue;
+  background-color: aqua;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  font-size: 26px;
 }
 
 .experiencia {
-    display: flex;
-    flex-direction: column;
-    color: blue;
-    background-color: aqua;
-    justify-content: center;
-    text-align: center;
-    padding: 20px;
-    font-size: 26px;
+  display: flex;
+  flex-direction: column;
+  color: blue;
+  background-color: aqua;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  font-size: 26px;
 }
 
 .habilidades {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
-.habilidades i, .hblandas i {
-    font-size: 35px;
-    margin: 10px 0;
+.habilidades i,
+.hblandas i {
+  font-size: 35px;
+  margin: 10px 0;
 }
 
 .hblandas {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 .th {
-    background-color: white;
-    color: black;
-    border-radius: 10px;
-    padding: 15px;
-    text-align: center;
-    border: 3px solid green;
-    transition: transform 0.67s;
+  background-color: white;
+  color: black;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  border: 3px solid green;
+  transition: transform 0.67s;
 }
 
-.th:hover, .thb:hover {
-    transform: translateY(-5px);
+.th:hover,
+.thb:hover {
+  transform: translateY(-5px);
 }
 
 .titulo {
-    font-size: 45px;
-    text-align: center;
-    color: white;
-    letter-spacing: 3px;
-    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
-    margin: 30px;
+  font-size: 45px;
+  text-align: center;
+  color: white;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  margin: 30px;
 }
 
 .thb {
-    background-color: white;
-    color: black;
-    border-radius: 10px;
-    padding: 15px;
-    text-align: center;
-    border: 3px solid orange;
-    transition: transform 0.67s;
+  background-color: white;
+  color: black;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  border: 3px solid orange;
+  transition: transform 0.67s;
 }
 
 .bannerb * {
-    padding: 10px;
-    color: white;
-    font-size: 20px;
-    font-weight: bold;
-    text-align: center;
-    background-color: orange;
-    margin-top: 0px;
+  padding: 10px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  background-color: orange;
+  margin-top: 0px;
 }
 
 .banner * {
-    padding: 10px;
-    color: white;
-    font-size: 20px;
-    font-weight: bold;
-    text-align: center;
-    background-color: green;
-    margin-top: 0px;
+  padding: 10px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  background-color: green;
+  margin-top: 0px;
 }
 
 .linea {
@@ -176,61 +178,111 @@ main {
 }
 
 .contacto {
-    bottom: 50px;
-    right: 50px;
-    position: fixed;
-    width: 67px;
-    height: 67px;
-    background-color: white;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.67);
-    transition: transform 0.67s;
+  bottom: 50px;
+  right: 50px;
+  position: fixed;
+  width: 67px;
+  height: 67px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.67);
+  transition: transform 0.67s;
 }
 
 .contacto:hover {
-    transform: translateY(-5px);
+  transform: translateY(-5px);
 }
 
 footer {
-    margin-top: 50px;
-    background-color: aliceblue;
-    bottom: 0px;
-    display: flex;
-    justify-content: space-around ;
-    align-items: center;
+  margin-top: 50px;
+  background-color: aliceblue;
+  bottom: 0px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
 }
 
 .redes {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    width: 567px;
-    margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  width: 567px;
+  margin: auto;
 }
 
 .redes div {
-    background-color: white;
-    color: royalblue;
-    border-radius: 15px;
-    padding: 15px;
-    display: grid;
-    grid-template-columns: 70px 1fr;
-    align-items: center;
+  background-color: white;
+  color: royalblue;
+  border-radius: 15px;
+  padding: 15px;
+  display: flex;
+}
+
+.enlace {
+  display: flex;
+  flex-direction: column;
 }
 
 .redes div i {
-    font-size: 45px;
-    grid-row: span 2;
-    text-align: center;
+  font-size: 45px;
+  text-align: center;
 }
 
 .redes div h2 {
-    margin: 0;
+  margin: 0px;
 }
 
 .redes div p {
-    margin: 5px 0 0 0;
+  margin: 0px;
+}
+
+.tred:hover {
+  transform: translateY(-5px);
+}
+
+.tred {
+  transition: transform 0.67s;
+}
+
+.proyectos {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.tp {
+  background-color: white;
+  color: black;
+  border-radius: 6px;
+  padding: 25px;
+  box-shadow: 0 6px 7px rgba(0, 0, 0, 0.17);
+  text-align: center;
+}
+
+.tp img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 17px;
+  transition: transform 0.67s;
+}
+
+.tp h2 {
+  color: green;
+  margin-top: 0;
+}
+
+#erp {
+  color: red;
+}
+
+.tp h3 {
+  color: royalblue;
+}
+
+.tp p {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  line-height: 1.67;
 }
